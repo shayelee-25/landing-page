@@ -1,5 +1,5 @@
 html, body {
-    font-family: "Roboto", sans-serif;
+    font-family: Roboto, sans-serif;
     min-height: 100vh;
     margin: 0;
     padding: 0;
@@ -14,6 +14,7 @@ html, body {
     align-items: center;
     color:#E5E7EB;
     margin-top: auto;
+    padding: 5px;
 }
 
 .header {
@@ -53,8 +54,8 @@ ul {
     font-size: 18px;
     justify-content: center;
     align-items: center;
-   gap: 50px;
-   padding: 50px;;
+    gap: 50px;
+    padding: 50px;;
 }
 
 .one {
@@ -133,6 +134,7 @@ button {
     font-size: 25px;
     font-weight: 800;
     justify-content: flex-end;
+    margin-right: 45px;
 }
 
 .fourth {
@@ -173,5 +175,5 @@ button {
 .bottom {
     border: 1px solid white;
     border-radius: 8px;
-    padding: 4px;
+    padding: 0 4px;
 }
