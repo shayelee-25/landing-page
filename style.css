@@ -13,7 +13,6 @@ html, body {
     justify-content: center;
     align-items: center;
     color:#E5E7EB;
-    margin-top: auto;
     padding: 5px;
 }
 
@@ -67,6 +66,7 @@ ul {
     color:#F9FAF8;
     font-size: 48px;
     font-weight: 900;
+    margin-bottom: -20px;
 }
 
 img {
@@ -115,26 +115,31 @@ button {
 .third {
     background-color: #E5E7EB;
     color: #1F2937;
-    padding: 50px;
+    padding: 100px 50px;;
     margin-top: 55px;
     margin-bottom: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    width: 900px;
 }
 
 .quote {
     font-size: 36px;
-    display: flex;
-    font-size: 36px;
     color: #1F2937;
     font-weight: 300;
-    padding: 0 40px;
+    display: flex;
 }
 
 .credit {
     display: flex;
     font-size: 25px;
     font-weight: 800;
-    justify-content: flex-end;
-    margin-right: 45px;
 }
 
 .fourth {
